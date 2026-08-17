@@ -1,0 +1,19 @@
+{
+  "framework": "vite",
+  "functions": {
+    "api/buoy.js": {
+      "maxDuration": 20
+    }
+  },
+  "headers": [
+    {
+      "source": "/api/buoy",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, s-maxage=600, stale-while-revalidate=1800"
+        }
+      ]
+    }
+  ]
+}
